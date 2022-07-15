@@ -6,18 +6,18 @@ I only used the weights for goals, primary assists, secondary assists, shots on 
 
 Based on data from all seasons (2011/12-2020/21), the scores associated with each quantile are:
 
-10%-0.65
-20%-2.55
-30%-6.25
-40%-10.43
-50%-15.36
-60%-20.87
-70%-27.80
-80%-36.53
-90%-48.94
-92.5%-53.55
-95%-59.38
-97.5%-67.15
+* 10%-0.65
+* 20%-2.55
+* 30%-6.25
+* 40%-10.43
+* 50%-15.36
+* 60%-20.87
+* 70%-27.80
+* 80%-36.53
+* 90%-48.94
+* 92.5%-53.55
+* 95%-59.38
+* 97.5%-67.15
 
 The top 10 game scores were from:
 1. Kucherov (2018/19)
